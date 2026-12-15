@@ -2,13 +2,13 @@
 
 [![CI](https://github.com/a171861959/dotenv-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/a171861959/dotenv-guard/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](pyproject.toml)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](pyproject.toml)
 
 A **zero-dependency** Python CLI tool to validate `.env` files against `.env.example`, catch missing or mistyped configuration values early, and prevent leaked secrets from ever being committed.
 
 ## Why dotenv-guard?
 
-- **Zero dependencies** — Pure Python 3.9+ standard library; fast startup and trivial to run in CI or pre-commit hooks.
+- **Zero dependencies** — Pure Python 3.10+ standard library; fast startup and trivial to run in CI or pre-commit hooks.
 - **Schema validation via comments** — Annotate `.env.example` with `@type:` (`int`, `float`, `bool`, `port`, `url`, `email`, `enum(...)`, `regex(...)`) and `@optional` without maintaining a separate config file.
 - **Secret leak detection** — Catches AWS, GitHub, OpenAI, Anthropic, Stripe, Slack, Google, JWT, PEM private keys, database passwords in URLs, and high-entropy sensitive values—while masking secrets in output logs.
 - **Git & CI native** — Supports `--staged` pre-commit scanning, `--check-git` ignore verification, JSON output, and native GitHub Actions annotations (`--format github`).

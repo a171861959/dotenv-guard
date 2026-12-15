@@ -4,7 +4,7 @@ Contributions, bug reports, and feature suggestions are welcome!
 
 ## Design Principles
 
-- **Zero runtime dependencies**: Everything in `src/dotenv_guard/` must rely solely on the Python standard library (Python 3.9+).
+- **Zero runtime dependencies**: Everything in `src/dotenv_guard/` must rely solely on the Python standard library (Python 3.10+).
 - **Safe by default**: Never print raw secret values in error messages, logs, or generated templates.
 - **Clear exit codes**: `0` for pass, `1` for validation/security findings, `2` for usage or I/O errors.
 
